@@ -33,7 +33,7 @@
 
 #### Tools & Platforms
 <div>
-  <img src="https://skillicons.dev/icons?i=git,linux,figma,aws,postman,arch,unity,vscode,visualstudio,sublime,godot,blender,arch" height="40" />
+  <img src="https://skillicons.dev/icons?i=git,linux,figma,aws,postman,arch,unity,vscode,visualstudio,sublime,godot,blender" height="40" />
 </div>
 
 #### Security & Networking
