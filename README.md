@@ -38,7 +38,7 @@
 
 #### Security & Networking
 <div>
-  <img src="https://skillicons.dev" height="40" alt="Kali Linux" />
+  <img src="https://skillicons.dev" height="40" alt="arch" />
   <img src="https://simpleicons.org" height="40" width="40" alt="Wireshark" />
   <img src="https://simpleicons.org" height="40" width="40" alt="Splunk" />
 </div>
