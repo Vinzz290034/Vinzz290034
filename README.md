@@ -7,7 +7,7 @@
 
 
 - 🎓 BSIT Graduate at University of Cebu – Main Campus  
-- 🔐 Interested in Financial Technology and Incident Response Analyst
+- 🔐 Interested in Financial Technology and Incident Response 
 - 🧠 Focused on network defense, log analysis, and financial system workflows 
 
 ---
@@ -35,6 +35,14 @@
 <div>
   <img src="https://skillicons.dev/icons?i=git,linux,figma,aws,postman" height="40" />
 </div>
+
+#### Security & Networking
+<div>
+  <img src="https://shields.io" height="32" />
+  <img src="https://shields.io" height="32" />
+  <img src="https://shields.io" height="32" />
+</div>
+
 
 ---
 
