@@ -38,9 +38,10 @@
 
 #### Security & Networking
 <div>
-  https://cdn.simpleicons.org/splunk
-  https://cdn.simpleicons.org/wireshark
+  <img src="https://simpleicons.org" height="40" width="40" alt="Wireshark" />
+  <img src="https://simpleicons.org" height="40" width="40" alt="Splunk" />
 </div>
+
 
 
 ---
