@@ -38,9 +38,14 @@
 
 #### Security & Networking
 <div>
-  <img src="https://cdn.simpleicons.org" height="40" width="40" alt="Wireshark" />
-  <img src="https://cdn.simpleicons.org" height="40" width="40" alt="Splunk" />
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" height="40" width="40" alt="Wireshark" />
+  <img src="https://cdn.simpleicons.org/splunk/white" height="40" width="40" alt="Splunk" />
+  <img src="https://cdn.simpleicons.org/burpsuite/FF6633" height="40" width="40" alt="Burp Suite" />
+  <img src="https://cdn.simpleicons.org/elastic/005571" height="40" width="40" alt="Elastic Stack" />
+  <img src="https://cdn.simpleicons.org/tryhackme/212C42" height="40" width="40" alt="TryHackMe" />
+
 </div>
+
 
 
 
