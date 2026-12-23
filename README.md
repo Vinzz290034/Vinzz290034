@@ -38,8 +38,8 @@
 
 #### Security & Networking
 <div>
-  <img src="https://simpleicons.org" height="40" width="40" alt="Wireshark" />
-  <img src="https://simpleicons.org" height="40" width="40" alt="Splunk" />
+  <img src="https://cdn.simpleicons.org" height="40" width="40" alt="Wireshark" />
+  <img src="https://cdn.simpleicons.org" height="40" width="40" alt="Splunk" />
 </div>
 
 
