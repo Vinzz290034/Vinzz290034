@@ -1,5 +1,5 @@
 <h1 align="center">Hi <a href="#"><img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></a>, I'm Vince Andrew D. Santoya</h1>
-<p align="center">An aspiring full-stack developer and cybersecurity enthusiast</p>
+<p align="center">Independent FinTech Developer and Cybersecurity Enthusiast</p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1100"/>
 
@@ -7,8 +7,8 @@
 
 
 - 🎓 BSIT Graduate at University of Cebu – Main Campus  
-- 🔐 Passionate about cybersecurity and full-stack development 
-- 🧠 Currently learning C#, Next.js, and Python  
+- 🔐 Interested in Financial Technology and Incident Response Analyst
+- 🧠 Focused on network defense, log analysis, and financial system workflows 
 
 ---
 <img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="ILOVECODING"/>
