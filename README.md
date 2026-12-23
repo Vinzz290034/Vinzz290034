@@ -38,9 +38,9 @@
 
 #### Security & Networking
 <div>
-  <img src="https://shields.io" height="32" />
-  <img src="https://shields.io" height="32" />
-  <img src="https://shields.io" height="32" />
+  <img src="https://shields.io" height="32" alt="Kali Linux" />
+  <img src="https://shields.io" height="32" alt="Wireshark" />
+  <img src="https://shields.io" height="32" alt="Splunk" />
 </div>
 
 
